@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — Singularis CRM</title>
+  <meta name="description" content="Official account deactivation and data deletion instructions for Singularis CRM (com.gdinexus.gleam)." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090b10;
+        --surface: #10141d;
+        --surface-subtle: #161b26;
+        --border: #1e293b;
+        --text: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.12);
+        --accent-border: rgba(96, 165, 250, 0.28);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.68; font-size: 15px; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 20; }
+    .topbar-inner { max-width: 920px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; font-size: 15px; }
+    .brand-mark { width: 30px; height: 30px; border-radius: 8px; background: var(--text); color: var(--surface); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
+    .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; font-size: 13.5px; }
+    .nav-links a { color: var(--text-muted); font-weight: 500; }
+    .nav-links a.active { color: var(--text); font-weight: 600; }
+
+    .container { max-width: 920px; margin: 0 auto; padding: 36px 20px 64px; }
+    .hero, .section { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 26px 28px; margin-bottom: 16px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border); padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+    h1 { font-size: clamp(1.6rem, 3vw, 2rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.2; margin-bottom: 10px; }
+    .subtitle { color: var(--text-secondary); max-width: 72ch; }
+    .section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .icon-box { width: 34px; height: 34px; border-radius: 9px; background: var(--surface-subtle); border: 1px solid var(--border); color: var(--accent); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    h2 { font-size: 17px; font-weight: 650; letter-spacing: -0.015em; }
+    p { color: var(--text-secondary); margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    .mono { font-family: var(--mono); font-size: 12.5px; }
+    strong { color: var(--text); font-weight: 600; }
+
+    .steps { display: grid; gap: 12px; margin-top: 12px; }
+    .step { background: var(--surface-subtle); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: flex; gap: 14px; align-items: flex-start; }
+    .step-num { width: 24px; height: 24px; border-radius: 999px; background: var(--accent); color: #ffffff; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
+    .step-title { font-weight: 600; color: var(--text); margin-bottom: 3px; }
+    .step-desc { font-size: 14px; color: var(--text-secondary); }
+
+    .table-wrap { overflow-x: auto; margin-top: 12px; border: 1px solid var(--border); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; min-width: 540px; font-size: 13.5px; }
+    th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--surface-subtle); color: var(--text-muted); font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+    td { color: var(--text-secondary); }
+    tr:last-child td { border-bottom: none; }
+
+    .action-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+    .btn-primary { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 9px; background: var(--accent); color: #ffffff; font-weight: 600; font-size: 13.5px; }
+    .btn-secondary { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 9px; background: var(--surface-subtle); border: 1px solid var(--border); color: var(--text); font-weight: 600; font-size: 13.5px; }
+
+    .footer { max-width: 920px; margin: 0 auto; padding: 0 20px 44px; font-size: 13px; color: var(--text-muted); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    @media (max-width: 640px) { .hero, .section { padding: 20px 18px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand" style="text-decoration:none;">
+        <span class="brand-mark">SW</span>
+        <span>Singularis CRM</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./account-deletion.html" class="active">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 6h18"/>
+          <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/>
+          <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+        </svg>
+        <span>Account &amp; Data Deletion Request</span>
+      </div>
+      <h1>Account &amp; Data Deletion — Singularis CRM</h1>
+      <p class="subtitle">
+        <strong>Singularis CRM</strong> (<span class="mono">com.gdinexus.gleam</span>) uses employer-provisioned enterprise accounts authenticated via <strong>GPASS</strong> (<span class="mono">https://gpass.gdinexus.in</span>). Authorized users of <strong>Singularis Wealth Pvt Ltd</strong> can revoke sessions or request account and personal data deletion as outlined below.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="8.5" cy="7" r="4"/>
+            <line x1="18" y1="8" x2="23" y2="13"/>
+            <line x1="23" y1="8" x2="18" y2="13"/>
+          </svg>
+        </div>
+        <h2>How to Request Account &amp; Data Deletion</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div>
+            <div class="step-title">Clear Local Device Sessions Immediately</div>
+            <div class="step-desc">Open <strong>Singularis CRM &rarr; Settings &rarr; Sign Out</strong> to erase cached session tokens from your mobile device, and optionally revoke active GPASS logins inside the <a href="https://gpass.gdinexus.in/account" target="_blank" rel="noopener noreferrer">GPASS Account Center</a>.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div>
+            <div class="step-title">Submit an Account Deletion Request</div>
+            <div class="step-desc">Email our Enterprise Data Fiduciary (<a href="mailto:cs@singulariswealth.com">cs@singulariswealth.com</a>) and Platform Support (<a href="mailto:admin@gdinexus.in">admin@gdinexus.in</a>) from your registered email with the subject <strong>&ldquo;Account Deletion Request &mdash; Singularis CRM&rdquo;</strong>, specifying your full name and corporate email address.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div>
+            <div class="step-title">Identity Verification &amp; Completion (Within 30 Days)</div>
+            <div class="step-desc">An administrator verifies ownership and executes account deactivation and personal data deletion across GPASS and CRM systems within <strong>30 calendar days</strong>, sending written confirmation once complete.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <a class="btn-primary" href="mailto:cs@singulariswealth.com?cc=admin@gdinexus.in&subject=Account%20Deletion%20Request%20-%20Singularis%20CRM">
+          Request Account Deletion by Email
+        </a>
+        <a class="btn-secondary" href="https://gpass.gdinexus.in/account" target="_blank" rel="noopener noreferrer">
+          Open GPASS Account Center
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h2>Data Deletion &amp; Retention Scope</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Action Upon Deletion Request</th>
+              <th>Timeline / Legal Basis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>GPASS Auth &amp; Security Credentials</strong></td>
+              <td>Account disabled, active sessions &amp; refresh tokens revoked, TOTP/passkeys and SSO links purged</td>
+              <td>Immediate revocation; purged within 30 days</td>
+            </tr>
+            <tr>
+              <td><strong>Personal Profile &amp; Push Tokens</strong></td>
+              <td>Personal mobile/notification tokens cleared and CRM login access permanently deactivated</td>
+              <td>Within 30 days</td>
+            </tr>
+            <tr>
+              <td><strong>Regulatory &amp; Financial Audit Records</strong></td>
+              <td>Approved leave/expense vouchers, attendance logs, and client advisory audit entries are locked from user access</td>
+              <td>Retained only as required under Indian corporate law &amp; AMFI/SEBI audit mandates</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>&copy; 2026 Singularis Wealth Pvt Ltd &amp; GDI Nexus Software Solutions.</div>
+    <div><a href="./privacy.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Service</a></div>
+  </footer>
+</body>
+</html>

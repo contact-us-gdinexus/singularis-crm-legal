@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Singularis CRM</title>
+  <meta name="description" content="Official Privacy &amp; Data Protection Policy for Singularis CRM (com.gdinexus.gleam), operated for Singularis Wealth Pvt Ltd on the GLEAM &amp; GPASS platform by GDI Nexus Software Solutions." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090b10;
+        --surface: #10141d;
+        --surface-subtle: #161b26;
+        --border: #1e293b;
+        --border-strong: #334155;
+        --text: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.12);
+        --accent-border: rgba(96, 165, 250, 0.28);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 15px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--text);
+      color: var(--surface);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .nav-links a.active {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.65rem, 3vw, 2.1rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 15px;
+      max-width: 72ch;
+      margin-bottom: 20px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-item {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 14px;
+    }
+
+    .meta-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .meta-value {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .mono {
+      font-family: var(--mono);
+      font-size: 12.5px;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .icon-box {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 650;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.clean {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    ul.clean li {
+      position: relative;
+      padding-left: 16px;
+      color: var(--text-secondary);
+    }
+
+    ul.clean li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 5px;
+      height: 5px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-subtle);
+      color: var(--text-muted);
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .callout {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 13px 16px;
+      margin-top: 14px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .firm-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .firm-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+    }
+
+    .firm-role {
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .firm-name {
+      font-size: 15.5px;
+      font-weight: 650;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .firm-line {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px 44px;
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 640px) {
+      .hero, .section {
+        padding: 20px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand" style="text-decoration:none;">
+        <span class="brand-mark">SW</span>
+        <span>Singularis CRM</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html" class="active">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./account-deletion.html">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <span>Official Privacy &amp; Data Protection Policy</span>
+      </div>
+      <h1>Privacy Policy for Singularis CRM</h1>
+      <p class="subtitle">
+        <strong>Singularis CRM</strong> (built on the <strong>GLEAM</strong> enterprise platform by <strong>GDI Nexus Software Solutions</strong>) is a private enterprise CRM and workforce operations mobile application operated strictly for authorized personnel of <strong>Singularis Wealth Pvt Ltd</strong>.
+      </p>
+
+      <div class="meta-grid">
+        <div class="meta-item">
+          <div class="meta-label">Application &amp; Package ID</div>
+          <div class="meta-value">Singularis CRM (<span class="mono">com.gdinexus.gleam</span>)</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Effective Date</div>
+          <div class="meta-value">December 1, 2026 &middot; v1.0.0</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Data Fiduciary</div>
+          <div class="meta-value">Singularis Wealth Pvt Ltd</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-label">Platform &amp; IdP Operator</div>
+          <div class="meta-value">GDI Nexus Software Solutions</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M9 3v18"/>
+            <path d="M14 9h3"/>
+            <path d="M14 14h3"/>
+          </svg>
+        </div>
+        <h2>1. Enterprise Scope &amp; Applicability</h2>
+      </div>
+      <p>
+        This Privacy Policy applies specifically to the <strong>Singularis CRM</strong> mobile application for Android and iOS (<span class="mono">com.gdinexus.gleam</span>) and explains what data is collected, processed, stored, and shared during authenticated enterprise usage.
+      </p>
+      <p>
+        Access is restricted exclusively to provisioned employees, relationship managers, and administrators of <strong>Singularis Wealth Pvt Ltd</strong> (<span class="mono">AMFI ARN: 83358</span>). This policy aligns with the Digital Personal Data Protection (DPDP) Act, 2023 (India), the Information Technology Act, 2000, Google Play User Data requirements, and Apple App Store Privacy guidelines.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+        </div>
+        <h2>2. Authentication via GPASS Identity Provider</h2>
+      </div>
+      <p>
+        Singularis CRM delegates user sign-in to the centralized <strong>GPASS Identity Provider</strong> (<span class="mono">https://gpass.gdinexus.in</span>), operated by <strong>GDI Nexus Software Solutions</strong>, using standard <strong>OAuth 2.0 / OpenID Connect (OIDC) Authorization Code Flow with PKCE</strong> inside the device system browser.
+      </p>
+      <ul class="clean">
+        <li><strong>No Passwords Stored in App:</strong> Account passwords are never entered into or stored inside the Singularis CRM mobile application.</li>
+        <li><strong>GPASS Identity Records:</strong> During sign-in, GPASS processes your full name, corporate email, username, unique subject identifier (<span class="mono">gpass_sub</span>), assigned authorization roles, TOTP MFA / passkey enrollment status, and optional Google or Microsoft SSO federation links.</li>
+        <li><strong>Authentication Security Telemetry:</strong> GPASS logs sign-in IP address, browser/OS user-agent metadata, session timestamps, and session revocation events solely for fraud prevention, anomaly detection, and audit security.</li>
+        <li><strong>IdP Biometric Notice:</strong> If optional biometric verification is used on the GPASS web portal during sign-in, processing remains isolated on GPASS servers; Singularis CRM does not capture, read, or store facial or biometric data on your device. See <a href="https://gpass.gdinexus.in/privacy" target="_blank" rel="noopener noreferrer">gpass.gdinexus.in/privacy</a> for GPASS IdP-layer details.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <ellipse cx="12" cy="5" rx="9" ry="3"/>
+            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+            <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
+          </svg>
+        </div>
+        <h2>3. Information Collected &amp; Processed in the App</h2>
+      </div>
+      <p>
+        All business records are transmitted over HTTPS to the dedicated enterprise API (<span class="mono">https://api.singulariswealth.com</span>) strictly as needed for role-authorized workflows:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Specific Data Elements</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Employee Profile</strong></td>
+              <td>Name, email address, phone/mobile number, designation/role, user GUID</td>
+              <td>User identification, role-based access control, team directory</td>
+            </tr>
+            <tr>
+              <td><strong>CRM &amp; Client Records</strong></td>
+              <td>Lead/prospect/investor contact info, company details, investment interest, AUM figures, meetings, tasks, follow-up notes, and user-imported <span class="mono">.xlsx/.xls</span> sheets</td>
+              <td>Advisory workflow management, scheduled follow-ups, and client communications</td>
+            </tr>
+            <tr>
+              <td><strong>Workforce Operations</strong></td>
+              <td>Shift check-in/check-out times, work location labels, leave requests/balances, travel logs, expense amounts, and uploaded receipts/documents</td>
+              <td>Attendance tracking, leave management, and administrative expense approval</td>
+            </tr>
+            <tr>
+              <td><strong>App State &amp; Alerts</strong></td>
+              <td>Signed JWT session token, notification history, and optional push notification token</td>
+              <td>Maintaining active authenticated sessions and delivering task/meeting reminders</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="5" y="2" width="14" height="20" rx="2"/>
+            <line x1="12" y1="18" x2="12.01" y2="18"/>
+          </svg>
+        </div>
+        <h2>4. Device Permissions &amp; Location Clarification</h2>
+      </div>
+      <ul class="clean">
+        <li><strong>Notifications:</strong> Requested optionally to deliver task deadlines, meeting reminders, and workflow alerts. You may disable notifications anytime in app Settings or OS preferences.</li>
+        <li><strong>Files &amp; Document Picker:</strong> Accessed strictly when you manually select a file (such as a receipt, communication attachment, or spreadsheet) via the system picker. The app does not scan unrelated device storage.</li>
+        <li><strong>No GPS or Background Location Tracking:</strong> Singularis CRM does <strong>not</strong> collect device GPS coordinates or track background location. Attendance logs record user-entered or preset office labels, and the directory map does not access live device GPS.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"/>
+            <circle cx="6" cy="12" r="3"/>
+            <circle cx="18" cy="19" r="3"/>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+          </svg>
+        </div>
+        <h2>5. Data Sharing, Third-Party Services &amp; No Advertising</h2>
+      </div>
+      <p>
+        We do <strong>not</strong> sell, rent, or trade employee or client data, and the app contains <strong>zero advertising SDKs or third-party behavioral ad trackers</strong>. Data is shared strictly with the operational parties required to run the service:
+      </p>
+      <ul class="clean">
+        <li><strong>Singularis Wealth Pvt Ltd (Enterprise Client):</strong> Authorized administrators and managers access operational CRM and workforce records strictly under role-based permissions.</li>
+        <li><strong>GDI Nexus Software Solutions (Platform &amp; GPASS Operator):</strong> Hosts and maintains the CRM infrastructure and GPASS authentication service on encrypted cloud infrastructure.</li>
+        <li><strong>Federated Login Providers (Optional):</strong> If you choose Google or Microsoft SSO inside GPASS, basic identity verification attributes are exchanged with Google LLC or Microsoft Corporation strictly to complete authentication.</li>
+        <li><strong>Push Notification Delivery Services (Optional):</strong> When notifications are enabled, notification tokens and alert payloads transit via Apple Push Notification service (APNs), Google Firebase Cloud Messaging (FCM), and Expo Push services solely to deliver alerts to your device.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2l8 4v6c0 5.55-3.84 10.74-8 12-4.16-1.26-8-6.45-8-12V6l8-4z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <h2>6. Data Security &amp; Local Device Storage</h2>
+      </div>
+      <ul class="clean">
+        <li><strong>Encrypted Transit:</strong> All API and OIDC communications execute exclusively over HTTPS/TLS.</li>
+        <li><strong>Token Verification:</strong> GPASS issues RS256-signed JWTs validated on backend endpoints; expired tokens are cleared automatically on launch, and unauthorized responses invalidate the session immediately.</li>
+        <li><strong>Sandboxed Device Storage:</strong> Active tokens and lightweight offline UI caches are stored inside OS-sandboxed app storage and cleared upon signing out.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 6h18"/>
+            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/>
+            <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+          </svg>
+        </div>
+        <h2>7. Retention, User Rights &amp; Account Deletion</h2>
+      </div>
+      <p>
+        Under the DPDP Act, 2023 and applicable platform rules, authorized users may request access, correction, deactivation, or deletion of their account data.
+      </p>
+      <ul class="clean">
+        <li><strong>How to Request Deletion:</strong> Because accounts are employer-provisioned, users can sign out in-app, revoke active GPASS sessions via the <a href="https://gpass.gdinexus.in/account" target="_blank" rel="noopener noreferrer">GPASS Account Center</a>, or submit a formal deactivation/deletion request to <a href="mailto:cs@singulariswealth.com">cs@singulariswealth.com</a> or <a href="mailto:admin@gdinexus.in">admin@gdinexus.in</a>.</li>
+        <li><strong>Retention &amp; Regulatory Exceptions:</strong> Verified deletion requests are processed within <strong>30 days</strong>. Active GPASS login access and device session credentials are removed immediately upon deactivation, while financial advisory, audit, and statutory accounting records may be retained strictly as required under Indian law and AMFI/SEBI regulatory obligations.</li>
+      </ul>
+      <div class="callout">
+        Full step-by-step instructions are published on our dedicated <a href="./account-deletion.html">Account &amp; Data Deletion Page</a>.
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+        </div>
+        <h2>8. Children&rsquo;s Privacy &amp; Policy Updates</h2>
+      </div>
+      <p>
+        <strong>Audience (18+):</strong> Singularis CRM is strictly an enterprise workplace application for authorized adult employees and representatives (aged 18 and above). We do not knowingly collect personal information from children under 13 or minors under 18.
+      </p>
+      <p>
+        <strong>Policy Updates:</strong> We may update this Privacy Policy to reflect operational, legal, or platform changes. Material updates are reflected by revising the Effective Date above and synchronizing the in-app legal notice.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="icon-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <h2>9. Governance &amp; Privacy Contacts</h2>
+      </div>
+      <p>
+        For privacy inquiries, data correction requests, or grievance redressal, please contact either the Enterprise Data Fiduciary or the Platform &amp; Security Operator below:
+      </p>
+
+      <div class="firm-grid">
+        <div class="firm-card">
+          <div class="firm-role">Enterprise Data Fiduciary</div>
+          <div class="firm-name">Singularis Wealth Pvt Ltd</div>
+          <div class="firm-line">AMFI Registered Mutual Fund Distributor &middot; ARN: 83358</div>
+          <div class="firm-line">WeWork Cinnabar Hills, Embassy Golf Links Business Park, Challaghatta, Bengaluru, Karnataka - 560071</div>
+          <div class="firm-line">Email: <a href="mailto:cs@singulariswealth.com">cs@singulariswealth.com</a></div>
+          <div class="firm-line">Phone: <a href="tel:+918088035352">+91 8088 03 53 52</a></div>
+          <div class="firm-line">Hours: Monday &ndash; Friday, 10:00 AM &ndash; 5:30 PM IST</div>
+        </div>
+
+        <div class="firm-card">
+          <div class="firm-role">Platform Developer &amp; GPASS IdP Operator</div>
+          <div class="firm-name">GDI Nexus Software Solutions</div>
+          <div class="firm-line">Developer of GLEAM CRM &amp; GPASS Identity Platform</div>
+          <div class="firm-line">33, Thoppan Line, Fingerpost Kandal, Udagamandalam, Nilgiris, Tamil Nadu - 643001</div>
+          <div class="firm-line">Support Email: <a href="mailto:admin@gdinexus.in">admin@gdinexus.in</a></div>
+          <div class="firm-line">Helpline: <a href="tel:+919597434639">+91-9597434639</a> / <a href="tel:+918056584718">+91-8056584718</a></div>
+          <div class="firm-line">Web: <a href="https://www.gdinexus.in" target="_blank" rel="noopener noreferrer">www.gdinexus.in</a> &middot; <a href="https://gpass.gdinexus.in" target="_blank" rel="noopener noreferrer">gpass.gdinexus.in</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>&copy; 2026 Singularis Wealth Pvt Ltd &amp; GDI Nexus Software Solutions.</div>
+    <div>Singularis CRM (<span class="mono">com.gdinexus.gleam</span>) &middot; Effective December 1, 2026</div>
+  </footer>
+</body>
+</html>

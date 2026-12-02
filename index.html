@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal &amp; Trust Center — Singularis CRM</title>
+  <meta name="description" content="Official privacy, terms, and account deletion documentation for Singularis CRM (com.gdinexus.gleam)." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #090b10;
+        --surface: #10141d;
+        --surface-subtle: #161b26;
+        --border: #1e293b;
+        --text: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.12);
+        --accent-border: rgba(96, 165, 250, 0.28);
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.68; font-size: 15px; -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar { background: var(--surface); border-bottom: 1px solid var(--border); }
+    .topbar-inner { max-width: 920px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; font-size: 15px; }
+    .brand-mark { width: 30px; height: 30px; border-radius: 8px; background: var(--text); color: var(--surface); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; }
+    .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; font-size: 13.5px; }
+    .nav-links a { color: var(--text-muted); font-weight: 500; }
+    .nav-links a.active { color: var(--text); font-weight: 600; }
+
+    .container { max-width: 920px; margin: 0 auto; padding: 40px 20px 64px; }
+    .hero { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 18px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border); padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+    h1 { font-size: clamp(1.65rem, 3vw, 2.1rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.2; margin-bottom: 10px; }
+    .subtitle { color: var(--text-secondary); max-width: 72ch; }
+    .mono { font-family: var(--mono); font-size: 12.5px; }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .doc-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; text-decoration: none; color: inherit; transition: border-color 0.15s ease; }
+    .doc-card:hover { border-color: var(--accent); text-decoration: none; }
+    .icon-box { width: 36px; height: 36px; border-radius: 9px; background: var(--surface-subtle); border: 1px solid var(--border); color: var(--accent); display: inline-flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+    .doc-title { font-size: 16px; font-weight: 650; color: var(--text); margin-bottom: 6px; }
+    .doc-desc { font-size: 13.5px; color: var(--text-secondary); }
+    .doc-cta { font-size: 13px; font-weight: 600; color: var(--accent); }
+
+    .section { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px 28px; }
+    h2 { font-size: 16.5px; font-weight: 650; margin-bottom: 12px; }
+    .firm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+    .firm-card { background: var(--surface-subtle); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+    .firm-role { font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); margin-bottom: 4px; }
+    .firm-name { font-size: 15.5px; font-weight: 650; color: var(--text); margin-bottom: 6px; }
+    .firm-line { font-size: 13.5px; color: var(--text-secondary); margin-bottom: 4px; }
+
+    .footer { max-width: 920px; margin: 0 auto; padding: 0 20px 44px; font-size: 13px; color: var(--text-muted); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="./index.html" class="brand" style="text-decoration:none;">
+        <span class="brand-mark">SW</span>
+        <span>Singularis CRM</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./index.html" class="active">Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./account-deletion.html">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+        </svg>
+        <span>Legal &amp; Governance Portal</span>
+      </div>
+      <h1>Singularis CRM — Legal Documentation</h1>
+      <p class="subtitle">
+        Official compliance documents for <strong>Singularis CRM</strong> (<span class="mono">com.gdinexus.gleam</span>, built on the GLEAM platform and authenticated through GPASS) for <strong>Singularis Wealth Pvt Ltd</strong> and <strong>GDI Nexus Software Solutions</strong>.
+      </p>
+    </section>
+
+    <section class="cards">
+      <a class="doc-card" href="./privacy.html">
+        <div>
+          <div class="icon-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <div class="doc-title">Privacy Policy</div>
+          <div class="doc-desc">Data collection, GPASS OIDC authentication, device permissions, third-party processors, and user rights.</div>
+        </div>
+        <div class="doc-cta">Read Privacy Policy &rarr;</div>
+      </a>
+
+      <a class="doc-card" href="./terms.html">
+        <div>
+          <div class="icon-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+            </svg>
+          </div>
+          <div class="doc-title">Terms of Service</div>
+          <div class="doc-desc">Enterprise license scope, GPASS credential security, confidentiality obligations, and governing law.</div>
+        </div>
+        <div class="doc-cta">Read Terms of Service &rarr;</div>
+      </a>
+
+      <a class="doc-card" href="./account-deletion.html">
+        <div>
+          <div class="icon-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 6h18"/>
+              <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/>
+              <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+            </svg>
+          </div>
+          <div class="doc-title">Account &amp; Data Deletion</div>
+          <div class="doc-desc">Instructions to revoke GPASS sessions or request account deactivation and personal data removal.</div>
+        </div>
+        <div class="doc-cta">View Deletion Instructions &rarr;</div>
+      </a>
+    </section>
+
+    <section class="section">
+      <h2>Operating Entities</h2>
+      <div class="firm-grid">
+        <div class="firm-card">
+          <div class="firm-role">Enterprise Client &amp; Data Fiduciary</div>
+          <div class="firm-name">Singularis Wealth Pvt Ltd</div>
+          <div class="firm-line">AMFI Registered Mutual Fund Distributor &middot; ARN: 83358</div>
+          <div class="firm-line">WeWork Cinnabar Hills, Embassy Golf Links Business Park, Challaghatta, Bengaluru, Karnataka - 560071</div>
+          <div class="firm-line"><a href="mailto:cs@singulariswealth.com">cs@singulariswealth.com</a> &middot; <a href="tel:+918088035352">+91 8088 03 53 52</a></div>
+        </div>
+        <div class="firm-card">
+          <div class="firm-role">Platform Developer &amp; GPASS IdP Operator</div>
+          <div class="firm-name">GDI Nexus Software Solutions</div>
+          <div class="firm-line">33, Thoppan Line, Fingerpost Kandal, Udagamandalam, Nilgiris, Tamil Nadu - 643001</div>
+          <div class="firm-line"><a href="mailto:admin@gdinexus.in">admin@gdinexus.in</a> &middot; <a href="tel:+919597434639">+91-9597434639</a> / <a href="tel:+918056584718">+91-8056584718</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>&copy; 2026 Singularis Wealth Pvt Ltd &amp; GDI Nexus Software Solutions.</div>
+    <div>Singularis CRM (<span class="mono">com.gdinexus.gleam</span>) &middot; v1.0.0</div>
+  </footer>
+</body>
+</html>

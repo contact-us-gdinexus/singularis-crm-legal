@@ -516,9 +516,9 @@
               <td>Attendance tracking, leave management, and administrative expense approval</td>
             </tr>
             <tr>
-              <td><strong>App State &amp; Alerts</strong></td>
-              <td>Signed JWT session token, notification history, and optional push notification token</td>
-              <td>Maintaining active authenticated sessions and delivering task/meeting reminders</td>
+              <td><strong>App State, Device IDs &amp; Diagnostics</strong></td>
+              <td>Signed JWT session token, notification history, push/app installation identifiers, crash logs, and SDK diagnostics</td>
+              <td>Maintaining active sessions, delivering task/meeting alerts, and ensuring platform stability</td>
             </tr>
           </tbody>
         </table>
@@ -562,7 +562,8 @@
         <li><strong>Singularis Wealth Pvt Ltd (Enterprise Client):</strong> Authorized administrators and managers access operational CRM and workforce records strictly under role-based permissions.</li>
         <li><strong>GDI Nexus Software Solutions (Platform &amp; GPASS Operator):</strong> Hosts and maintains the CRM infrastructure and GPASS authentication service on encrypted cloud infrastructure.</li>
         <li><strong>Federated Login Providers (Optional):</strong> If you choose Google or Microsoft SSO inside GPASS, basic identity verification attributes are exchanged with Google LLC or Microsoft Corporation strictly to complete authentication.</li>
-        <li><strong>Push Notification Delivery Services (Optional):</strong> When notifications are enabled, notification tokens and alert payloads transit via Apple Push Notification service (APNs), Google Firebase Cloud Messaging (FCM), and Expo Push services solely to deliver alerts to your device.</li>
+        <li><strong>Push Notification Delivery Services (Optional):</strong> When notifications are enabled, push device tokens and alert payloads transit via Apple Push Notification service (APNs), Google Firebase Cloud Messaging (FCM), and Expo Push services solely to deliver alerts to your device.</li>
+        <li><strong>Native Map &amp; Platform SDK Diagnostics:</strong> Embedded platform libraries (including Google Play Services Maps SDK for Android and Firebase Installations) process device/app instance identifiers, crash logs, and performance diagnostics solely for map rendering and app stability.</li>
       </ul>
     </section>
 
